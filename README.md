@@ -4,31 +4,44 @@
 
 ### Penetration Tester · DevOps / Cloud · Network Security
 
-Final-year Computer Science student at **E-JUST** — Cybersecurity & Computer Networks, graduating June 2027.
-I break web, API, Android and cloud systems, then write reports people can actually fix from.
-
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-omar--riadd-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/omar-riadd)
 [![TryHackMe](https://img.shields.io/badge/TryHackMe-OmarRiad-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/OmarRiad)
 [![Email](https://img.shields.io/badge/Email-omar.riadd%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:omar.riadd@gmail.com)
 
-![eJPT](https://img.shields.io/badge/eJPT-Certified-FF6B35?style=flat-square)
-![ISC2 CC](https://img.shields.io/badge/ISC2-CC-003366?style=flat-square)
-![Linux+](https://img.shields.io/badge/CompTIA-Linux%2B-F5C518?style=flat-square&logo=linux&logoColor=black)
-![HCIA](https://img.shields.io/badge/Huawei-HCIA--Datacom-C7000B?style=flat-square)
-
 </div>
 
----
-
-```bash
-$ whoami
-omar-riad  # Alexandria, Egypt · open to pentest / DevOps / network roles
-
-$ cat focus.txt
-[1] Penetration testing   web · API · Android · cloud
-[2] DevOps / cloud        AWS · Terraform · Kubernetes · CI/CD
-[3] Network engineering   routing · switching · VLANs · security
+```text
+                         .oOOOOOOOo.                    omar@riad
+                      .oOOOOOOOOOOOOOo.                 ---------
+                    .oOOO'  'OOOO'  'OOOo.              OS: ...................... Kali / Linux mindset
+                   oOOO      OOOO      OOOo             Host: .................... Alexandria, Egypt
+                  oOOO       OOOO       OOOo            Kernel: .................. Cybersecurity & Networks
+                  oOOOo     .OOOO.     oOOOo            Uptime: .................. Final year, E-JUST '27
+                   oOOOOo.   'OO'   .oOOOOo             Shell: ................... bash · zsh · python
+                    'OOOOOOo.    .oOOOOOO'              IDE: ..................... Burp Suite, VS Code
+                      'OOOOOOOOOOOOOO'                  
+                   .oOOO'  'OOOOOO'  'OOOo.             Languages.Programming: ..... Python, Bash, Go, JS
+                .oOOOO       OOOO       OOOOo.          Languages.Computer: ...... HTTP, DNS, TCP/IP, SQL
+              .oOOOOO        OOOO        OOOOOo.        Languages.Real: .......... Arabic, English
+             oOOOOOO         OOOO         OOOOOOo       
+            oOOOOOOo        .OOOO.        oOOOOOOo      Hobbies.Software: ........ Building security tools
+           oOOOOOOOo       oOOOOOOo       oOOOOOOOo     Hobbies.Hardware: ........ Routers, switches, labs
+          oOOOOOOOOo      oOOOOOOOOo      oOOOOOOOOo    
+         'OOOOOOOOOOo    oOOOOOOOOOOo    oOOOOOOOOOO'   - Contact
+          'OOOOOOOOOOOo  oOOOOOOOOOOOo  oOOOOOOOOOO'    Email.Personal: .......... omar.riadd@gmail.com
+            'OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO'      LinkedIn: ................ in/omar-riadd
+              'OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO'        TryHackMe: ............... OmarRiad (top 6%)
+                ''OOOOOOOOOOOOOOOOOOOOOOOOOO''          
+                                                        - Certifications
+                                                        eJPT · ISC2 CC · Linux+ · HCIA-Datacom
+                                                        
+                                                        - Focus
+                                                        [1] Penetration testing ... web / API / Android / cloud
+                                                        [2] DevOps / cloud ........ AWS / Terraform / K8s
+                                                        [3] Network engineering ... routing / switching / VLANs
 ```
+
+---
 
 ## What I do
 
