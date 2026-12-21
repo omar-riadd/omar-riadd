@@ -1,16 +1,69 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**omar-riadd/omar-riadd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Omar Riad
 
-Here are some ideas to get you started:
+### Penetration Tester · DevOps / Cloud · Network Security
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Final-year Computer Science student at **E-JUST** — Cybersecurity & Computer Networks, graduating June 2027.
+I break web, API, Android and cloud systems, then write reports people can actually fix from.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-omar--riadd-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/omar-riadd)
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-OmarRiad-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/OmarRiad)
+[![Email](https://img.shields.io/badge/Email-omar.riadd%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:omar.riadd@gmail.com)
+
+![eJPT](https://img.shields.io/badge/eJPT-Certified-FF6B35?style=flat-square)
+![ISC2 CC](https://img.shields.io/badge/ISC2-CC-003366?style=flat-square)
+![Linux+](https://img.shields.io/badge/CompTIA-Linux%2B-F5C518?style=flat-square&logo=linux&logoColor=black)
+![HCIA](https://img.shields.io/badge/Huawei-HCIA--Datacom-C7000B?style=flat-square)
+
+</div>
+
+---
+
+```bash
+$ whoami
+omar-riad  # Alexandria, Egypt · open to pentest / DevOps / network roles
+
+$ cat focus.txt
+[1] Penetration testing   web · API · Android · cloud
+[2] DevOps / cloud        AWS · Terraform · Kubernetes · CI/CD
+[3] Network engineering   routing · switching · VLANs · security
+```
+
+## What I do
+
+- **Offensive security** — 40+ network and web penetration tests in the DEPI program, 20 critical/high findings, CVSS-rated reports under PTES and OWASP methodologies
+- **Bug bounty** — 6 HackerOne reports across Discover, Arc, Banco Plata and Wolt, with outcomes stated honestly on my CV
+- **Tool building** — I build the tools I wish existed during a test, instead of only running other people's
+- **Cloud & DevOps** — Terraform-built AWS networks, Kubernetes on EKS with GitOps, CI/CD pipelines and runbooks
+
+## Featured projects
+
+| Project | What it is |
+|---|---|
+| [Frida Suite](https://github.com/omar-riadd/Frida-Suite) | Runtime crypto and anti-tamper inspection for Android. 20 rules mapped to OWASP MASVS v2 / CWE, validated on InsecureBankv2, key material redacted by default |
+| [Secure-AWS-Network-Architecture](https://github.com/omar-riadd/Secure-AWS-Network-Architecture) | Four-week Terraform AWS lab: VPC, Transit Gateway, PrivateLink, VPN, WAF, Flow Logs and incident response. 17/17 connectivity and segmentation checks passed on a live deployment |
+| [KubeShop](https://github.com/omar-riadd/KubeShop) | Go microservices + React storefront on Terraform-provisioned EKS, Argo CD / Argo Rollouts, Helm, observability and security gates |
+| [LLM-Red-Teaming](https://github.com/omar-riadd/LLM-Red-Teaming) | Red-teaming tooling for LLM systems: how AI fails, leaks data, or gives confident wrong answers |
+| [ShadowRecon](https://github.com/omar-riadd/ShadowRecon) | Recon automation for attack-surface mapping |
+| [cloudpath-mapper](https://github.com/omar-riadd/cloudpath-mapper) | AWS attack-path mapping |
+| [detection-engineering-lab](https://github.com/omar-riadd/detection-engineering-lab) | Detection engineering experiments, from the defender's side of my own attacks |
+
+## Toolbox
+
+**Pentesting:** Burp Suite · Nmap · Metasploit · Wireshark · Frida · OWASP Top 10 / MASVS
+**Languages:** Python · Bash · Go · JavaScript
+**Cloud / DevOps:** AWS · Terraform · Docker · Kubernetes · Helm · Argo CD · GitHub Actions · Linux
+**Networking:** CCNA (NTI course) · HCIA-Datacom · OSPF · VLANs · ACLs · DNS / DHCP
+
+## Training
+
+DEPI Vulnerability Analysis & Penetration Testing · DEPI AWS Security & Cloud Computing · ITI Cybersecurity Intensive Training · NTI Ethical Hacking (Upskilling) · TryHackMe Junior Pentester / Web App Pentesting paths, top 6%
+
+---
+
+<div align="center">
+
+*Authorized testing only. Scope first, exploit second, report always.*
+
+</div>
