@@ -11,34 +11,28 @@
 </div>
 
 ```text
-                         .oOOOOOOOo.                    omar@riad
-                      .oOOOOOOOOOOOOOo.                 ---------
-                    .oOOO'  'OOOO'  'OOOo.              OS: ...................... Kali / Linux mindset
-                   oOOO      OOOO      OOOo             Host: .................... Alexandria, Egypt
-                  oOOO       OOOO       OOOo            Kernel: .................. Cybersecurity & Networks
-                  oOOOo     .OOOO.     oOOOo            Uptime: .................. Final year, E-JUST '27
-                   oOOOOo.   'OO'   .oOOOOo             Shell: ................... bash · zsh · python
-                    'OOOOOOo.    .oOOOOOO'              IDE: ..................... Burp Suite, VS Code
-                      'OOOOOOOOOOOOOO'                  
-                   .oOOO'  'OOOOOO'  'OOOo.             Languages.Programming: ..... Python, Bash, Go, JS
-                .oOOOO       OOOO       OOOOo.          Languages.Computer: ...... HTTP, DNS, TCP/IP, SQL
-              .oOOOOO        OOOO        OOOOOo.        Languages.Real: .......... Arabic, English
-             oOOOOOO         OOOO         OOOOOOo       
-            oOOOOOOo        .OOOO.        oOOOOOOo      Hobbies.Software: ........ Building security tools
-           oOOOOOOOo       oOOOOOOo       oOOOOOOOo     Hobbies.Hardware: ........ Routers, switches, labs
-          oOOOOOOOOo      oOOOOOOOOo      oOOOOOOOOo    
-         'OOOOOOOOOOo    oOOOOOOOOOOo    oOOOOOOOOOO'   - Contact
-          'OOOOOOOOOOOo  oOOOOOOOOOOOo  oOOOOOOOOOO'    Email.Personal: .......... omar.riadd@gmail.com
-            'OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO'      LinkedIn: ................ in/omar-riadd
-              'OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO'        TryHackMe: ............... OmarRiad (top 6%)
-                ''OOOOOOOOOOOOOOOOOOOOOOOOOO''          
-                                                        - Certifications
-                                                        eJPT · ISC2 CC · Linux+ · HCIA-Datacom
-                                                        
-                                                        - Focus
-                                                        [1] Penetration testing ... web / API / Android / cloud
-                                                        [2] DevOps / cloud ........ AWS / Terraform / K8s
-                                                        [3] Network engineering ... routing / switching / VLANs
+            .-=========-.              omar@riad
+          .'  .-------.  '.            ---------
+         /   /  .---.  \   \           OS: Kali / Linux mindset
+        |   |  /     \  |   |          Host: Alexandria, Egypt
+        |   | |       | |   |          Kernel: Cybersecurity & Networks
+     .--'   | |       | |   '--.       Uptime: Final year, E-JUST '27
+    /  .----' '-------' '----.  \      Shell: bash, python
+   |  /  ___________________  \  |     IDE: Burp Suite, VS Code
+   | |  |                   |  | |     
+   | |  |       .---.       |  | |     Languages.Programming: Python, Bash, Go, JS
+   | |  |      /  _  \      |  | |     Languages.Computer: HTTP, DNS, TCP/IP, SQL
+   | |  |     |  (_)  |     |  | |     Languages.Real: Arabic, English
+   | |  |      \  |  /      |  | |     
+   | |  |       '-|-'       |  | |     Hobbies.Software: Building security tools
+   | |  |        |_|        |  | |     Hobbies.Hardware: Routers, switches, labs
+   | |  |      >_ pentest   |  | |     
+   |  \  '-------------------'  /  |   Contact: omar.riadd@gmail.com
+    \  '-----------------------'  /    LinkedIn: in/omar-riadd
+     '--.......................--'     TryHackMe: OmarRiad (top 6%)
+                                       Certs: eJPT, ISC2 CC, Linux+, HCIA
+                                       
+                                       Focus: [1] Pentest  [2] DevOps  [3] Network
 ```
 
 ---
